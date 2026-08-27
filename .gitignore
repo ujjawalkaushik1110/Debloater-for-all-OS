@@ -1,0 +1,11 @@
+# the tool writes these next to itself at runtime - never commit them
+AppManager-Data/
+*.log
+Installed-Apps_*.csv
+System-Health_*.txt
+Hardware-Report_*.txt
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
